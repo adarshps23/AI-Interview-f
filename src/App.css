@@ -1,38 +1,114 @@
-.App {
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  min-height: 100vh; /* allows scrolling */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* start from top instead of center */
+  padding: 30px 0;
+}
+
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 450px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+h1 {
+  margin-bottom: 20px;
+  color: #1e3c72;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+input:focus {
+  border-color: #1e3c72;
+  outline: none;
+}
+
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #667eea, #764ba2); /* 🔥 nicer button */
   color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.questions {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.questions p {
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+
+h2 {
+  margin-top: 30px;
+  color: #333;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+.difficulty-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  max-width: 300px;
+  padding: 10px 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.difficulty-select:hover {
+  border-color: #888;
+}
+
+
+.difficulty-select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
 }
